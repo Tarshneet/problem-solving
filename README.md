@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Tarshneet/problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/Tarshneet/problem-solving/tree/master/0027-remove-element) |
 | [0414-third-maximum-number](https://github.com/Tarshneet/problem-solving/tree/master/0414-third-maximum-number) |
 | [1470-shuffle-the-array](https://github.com/Tarshneet/problem-solving/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Tarshneet/problem-solving/tree/master/1480-running-sum-of-1d-array) |
@@ -27,4 +28,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Tarshneet/problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/Tarshneet/problem-solving/tree/master/0027-remove-element) |
 <!---LeetCode Topics End-->
