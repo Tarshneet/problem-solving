@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Tarshneet/problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Tarshneet/problem-solving/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Tarshneet/problem-solving/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0189-rotate-array](https://github.com/Tarshneet/problem-solving/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Tarshneet/problem-solving/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/Tarshneet/problem-solving/tree/master/0414-third-maximum-number) |
 | [1470-shuffle-the-array](https://github.com/Tarshneet/problem-solving/tree/master/1470-shuffle-the-array) |
@@ -32,5 +33,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Tarshneet/problem-solving/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Tarshneet/problem-solving/tree/master/0027-remove-element) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Tarshneet/problem-solving/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0189-rotate-array](https://github.com/Tarshneet/problem-solving/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Tarshneet/problem-solving/tree/master/0283-move-zeroes) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/Tarshneet/problem-solving/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
